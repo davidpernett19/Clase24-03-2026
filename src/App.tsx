@@ -7,6 +7,7 @@ import Favoritos from './favoritos'
 import Home from './home'
 import Informativa from './informativa'
 import Usuario from './usuario'
+ 
 
 
 function App() {
@@ -29,7 +30,7 @@ function App() {
 
         <Routes>
           <Route path='/' element={<Home /> } />
-          <Route path='/equipo' element={<Equipo /> } />
+          <Route path='/equipo/:equipo' element={<Equipo /> } />
           <Route path='/favoritos' element={<Favoritos /> } />
           <Route path='/informativo' element={<Informativa /> } />
           <Route path='/original' element={<Original /> } />
